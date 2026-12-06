@@ -1,43 +1,10 @@
 import Link from 'next/link';
-import VideoCarousel from '@/components/VideoCarousel';
+import HomeHero from '@/components/HomeHero';
 
 export default function Home() {
   return (
     <>
-      {/* Hero Section with Video Background */}
-      <section className="relative py-20 md:py-32 overflow-hidden min-h-[600px] flex items-center">
-        {/* Video Carousel Background */}
-        <div className="absolute inset-0">
-          <VideoCarousel />
-        </div>
-        
-        {/* Content */}
-        <div className="container relative z-20">
-          <div className="max-w-2xl">
-            <h1 className="text-4xl md:text-6xl font-bold text-white mb-6 leading-tight drop-shadow-2xl">
-              Run your business online. Reliably.
-            </h1>
-            <p className="text-lg md:text-xl text-white mb-8 leading-relaxed drop-shadow-lg">
-              KhulaNode builds and operates digital business systems. We handle subscriptions,
-              payments, and online operations so you can focus on growing your business.
-            </p>
-            <div className="flex flex-col sm:flex-row gap-4">
-              <Link
-                href="/contact"
-                className="px-8 py-3 bg-white text-brand-darkblue rounded-lg font-semibold hover:shadow-xl hover:scale-105 transition-all inline-block text-center"
-              >
-                Get Started
-              </Link>
-              <Link
-                href="#how-it-works"
-                className="px-8 py-3 border-2 border-white text-white rounded-lg font-semibold hover:bg-white hover:text-brand-darkblue transition-all inline-block text-center"
-              >
-                Learn More
-              </Link>
-            </div>
-          </div>
-        </div>
-      </section>
+      <HomeHero />
 
       {/* What We Do */}
       <section className="py-16 md:py-20 bg-gradient-to-br from-white via-brand-cyan/5 to-brand-blue/5">
