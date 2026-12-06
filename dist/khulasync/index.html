@@ -66,7 +66,13 @@
         <h2>How it fits your business</h2>
         <p>If you run a consultancy, for example, a prospective client can book an introductory call from your website and receive the details by email. Your team can spend the time preparing for the call instead of arranging it.</p>
       </div>
-      <a class="button primary" href="/?service=booking#contact">Get KhulaSync</a>
+      <div class="product-actions">
+        <a class="button primary" href="/?service=booking#contact">Get KhulaSync</a>
+        <a class="button outline"
+           href="https://bookings.khulanode.com/moloko-mokubedi?layout=column"
+           target="_blank" rel="noopener"
+           onclick="if (typeof window.BookingEmbed?.open === 'function') { window.BookingEmbed.open('moloko-mokubedi', { layout: 'column' }); event.preventDefault(); }">Book a Meeting</a>
+      </div>
     </div>
   </section>
 </main>
@@ -76,4 +82,5 @@
     <a href="/acceptable-use/">Acceptable Use Policy</a>
   </nav><a href="mailto:admin@khulanode.com">admin@khulanode.com</a></div></footer>
 <script src="/site-menu.js" defer></script>
+<script src="https://bookings.khulanode.com/embed.js" async></script>
 </body></html>
