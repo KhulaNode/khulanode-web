@@ -10,3 +10,21 @@ services:
       timeout: 5s
       retries: 3
       start_period: 5s
+
+  contact-api:
+    build: ./contact
+    restart: unless-stopped
+    environment:
+      EMAIL_ADAPTER: ${EMAIL_ADAPTER:-smtp}
+      EMAIL_FROM_NAME: ${EMAIL_FROM_NAME:-KhulaNode}
+      EMAIL_FROM_ADDRESS: ${EMAIL_FROM_ADDRESS:-admin@khulanode.com}
+      SMTP_HOST: ${SMTP_HOST:-smtp.foundermail.mx}
+      SMTP_PORT: ${SMTP_PORT:-587}
+      SMTP_USERNAME: ${SMTP_USERNAME:-admin@khulanode.com}
+      SMTP_PASSWORD: ${SMTP_PASSWORD:-}
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000/health').then(r => process.exit(r.ok ? 0 : 1)).catch(() => process.exit(1))"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 5s

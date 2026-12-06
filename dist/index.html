@@ -91,9 +91,9 @@
         <h2 id="contact-title">What would help your business grow?</h2>
         <p>Tell us where you’re starting and what you want to improve. We’ll talk through what makes sense for your business.</p>
       </div>
-      <form class="enquiry-form" id="enquiry-form" method="post" aria-labelledby="enquiry-title" aria-describedby="enquiry-note">
+      <form class="enquiry-form" id="enquiry-form" action="/api/contact" method="post" aria-labelledby="enquiry-title" aria-describedby="enquiry-note">
         <h3 id="enquiry-title">Project enquiry</h3>
-        <p id="enquiry-note">Online enquiries are currently unavailable.</p>
+        <p id="enquiry-note">Choose a service and tell us what your business needs.</p>
         <div class="enquiry-fields">
           <div class="enquiry-field"><label for="enquiry-company">Company name</label><input id="enquiry-company" name="company" autocomplete="organization" maxlength="120" required></div>
           <div class="enquiry-field"><label for="enquiry-email">Email address</label><input type="email" id="enquiry-email" name="email" autocomplete="email" maxlength="254" required></div>
@@ -111,7 +111,9 @@
           </select></div>
           <div class="enquiry-field enquiry-message"><label for="enquiry-message">Tell us about your project</label><textarea id="enquiry-message" name="message" rows="4" maxlength="3000" placeholder="Tell us more about your business and what you need." required></textarea></div>
         </div>
+        <div hidden><label for="enquiry-website">Leave this field empty</label><input id="enquiry-website" name="website" tabindex="-1" autocomplete="off"></div>
         <button type="submit" class="button primary" disabled>Send enquiry</button>
+        <p id="enquiry-status" role="status"></p>
       </form>
     </div>
   </section>
@@ -123,5 +125,6 @@
   </nav><a href="mailto:admin@khulanode.com">admin@khulanode.com</a></div></footer>
 <script src="/site-menu.js" defer></script>
 <script src="/enquiry-service.js" defer></script>
+<script src="/enquiry-form.js" defer></script>
 </body>
 </html>

@@ -169,3 +169,5 @@ html:has(.site-menu[open]){overflow:hidden}
 .legal-copy p,.legal-copy ul{margin-top:.65rem}
 .legal-copy ul{padding-left:1.3rem}
 .legal-copy a{color:var(--teal);text-underline-offset:.2em}
+
+#enquiry-status:empty{display:none}
